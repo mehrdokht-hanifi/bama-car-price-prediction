@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Database
+database/*.db
+
+# ML artifacts
+ml/*.csv
+ml/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
